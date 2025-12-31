@@ -1,0 +1,51 @@
+  <div class="gray-background">
+      <div class="container today-special">
+        <h2>Special menu</h2>
+        <h1>Today’s Special</h1>
+        <p>
+          Special menu oftenly comes different everyday, this is our special
+          food for today
+        </p>
+      </div>
+      <div class="container sushi-title">
+        <div class="sushi-card">
+          <img src="/img/Mask group.png" alt="" />
+          <h1>TUNA SUSHI</h1>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ut
+            imperdiet lectus.
+          </p>
+          <div class="tuna-sushi-star">
+            <img src="/img/Star 1.png" alt="tuna sushi" />
+          </div>
+          <a href="">Order Now</a>
+        </div>
+        <div class="sushi-card">
+          <img src="/img/Mask group (1).png" alt="" />
+          <h1>SALMON SUSHI</h1>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ut
+            imperdiet lectus.
+          </p>
+          <div class="tuna-sushi-star">
+            <img src="/img/Star 1.png" alt="tuna sushi" />
+          </div>
+          <a href="">Order Now</a>
+        </div>
+        <div class="sushi-card">
+          <img src="/img/Mask group (2).png" alt="" />
+          <h1>JUST SUSHI</h1>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ut
+            imperdiet lectus.
+          </p>
+          <div class="tuna-sushi-star">
+            <img src="/img/Star 1.png" alt="tuna sushi" />
+          </div>
+          <a href="">Order Now</a>
+        </div>
+      </div>
+      <img class="full-width-divider" src="/img/Image Divider.png" alt="" />
+    </div>
+  </body>
+</html>
